@@ -44,7 +44,7 @@ If a synced folder such as OneDrive times out while saving, set `POWER_OUT` to a
 2. If the calculations changed, make the same change in `index.html` and `Scripts/`, and check that the numbers match.
 3. Update the version and date in `APP`, near the top of the script in `index.html`.
 4. Push to `main`. GitHub Pages publishes it, usually within a few minutes.
-5. Update the articles in `docs/wiki/`, including [[Version History]], then run `python3 Scripts/build_help.py` and push `help.html` too.
+5. Update the articles in `docs/wiki/`, including [[Version History]], then run `python3 Scripts/build_help.py` and push `help.html` too. Copy the same articles to the repository's GitHub wiki.
 
 ## Credits and trademarks
 

@@ -7,7 +7,7 @@
 | Only one file loads, or a new feature is missing | Reload fully: **Cmd+Shift+R** on a Mac, **Ctrl+F5** on Windows |
 | "can't tell the month" | Put the month in the file name, like `2026-10` |
 | "no 'Power of One' sheet" or "unexpected columns" | Use the original spreadsheet, not a copy with renamed sheets or columns |
-| Someone who left still appears | Save a [[Chapter Rosters\|roster]] |
+| Someone who left still appears | Save a roster. See [[Chapter Rosters]] |
 | A member appears twice | Their name is spelled differently in two months |
 | My roster is gone | It is saved per browser. Paste it again on this computer |
 | The page is slow | A nationwide file has 70,000+ members. Pick a region or chapter |
