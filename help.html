@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Power of One Trends</title>
+<meta name="description" content="How to use the Power of One Member Trends tool by BNI Lakefront.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<!-- Built by Scripts/build_help.py from docs/wiki. Edit the articles there, not help.html. -->
+<style>
+:root{color-scheme:light;--bg:#f4f4f5;--surface:#fff;--border:#dfe0e2;--text:#1d1d1f;--text2:#54565a;--brand:#d12031;--link:#b3192a;--soft:#fbe7ea;--code:#efeff1}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#141415;--surface:#1d1d1f;--border:#333438;--text:#f2f2f3;--text2:#c4c5c9;--link:#ff9aa5;--soft:#3a1519;--code:#2a2b2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.bar{background:var(--brand);color:#fff;border-bottom:4px solid #54565a}
+.bar>div{max-width:1120px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:16px}
+.bar img{height:40px;width:auto}
+.bar b{font-size:20px;line-height:1.2}
+.bar a{margin-left:auto;color:#fff;border:1px solid rgba(255,255,255,.7);border-radius:8px;padding:6px 12px;text-decoration:none;font-size:14px;white-space:nowrap}
+.bar :focus-visible{outline-color:#fff}
+.lay{max-width:1120px;margin:0 auto;padding:24px 16px 48px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;align-items:start}
+aside{position:sticky;top:16px;font-size:15px}
+aside input{width:100%;font:inherit;font-size:16px;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+aside summary{display:none}
+aside h2{font-size:13px;color:var(--text2);margin:18px 0 4px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li a{display:block;padding:5px 10px;border-radius:6px;color:var(--text);text-decoration:none}
+aside li a:hover{background:var(--soft)}
+aside li a[aria-current]{background:var(--soft);font-weight:600}
+main{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px 32px;min-width:0}
+main>*{max-width:46rem}
+h1{font-size:28px;line-height:1.2;margin:0 0 14px;text-wrap:balance}
+article h2{font-size:20px;line-height:1.3;margin:30px 0 8px}
+article p,article ul,article ol{margin:0 0 14px}
+article li{margin:4px 0}
+.tw{overflow-x:auto;margin:0 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--border);min-width:84px}
+th{color:var(--text2);font-size:14px}
+code{background:var(--code);border-radius:4px;padding:1px 5px;font:14px ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+pre{background:var(--code);border-radius:8px;padding:12px;overflow-x:auto;margin:0 0 14px}
+pre code{padding:0;background:none;overflow-wrap:normal}
+.pager{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--border);margin-top:32px;padding-top:16px}
+.pager a{text-decoration:none;font-weight:600}
+.pager a:last-child{text-align:right}
+.pager span{display:block;font-size:13px;font-weight:400;color:var(--text2)}
+.js article:not(.on),#results[hidden]{display:none}
+#results a{font-weight:600}
+#results p{margin:0 0 16px}
+mark{background:var(--soft);color:inherit;border-radius:3px}
+footer{max-width:1120px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--text2)}
+@media (max-width:760px){
+  .lay{grid-template-columns:minmax(0,1fr);gap:14px;padding-top:14px}
+  aside{position:static}
+  aside summary{display:block;cursor:pointer;font-weight:600;padding:10px 0 2px}
+  main{padding:20px 16px}
+  .bar b{font-size:17px}
+  .bar img{height:32px}
+}
+@media print{.bar a,aside,.pager{display:none}.lay{display:block}main{border:0;padding:0}}
+</style>
+</head>
+<body>
+<header class="bar"><div><img src="assets/bni-logo-white.png" alt="BNI" width="104" height="40"><b>Power of One Help</b><a href="./">Open the tool</a></div></header>
+<div class="lay">
+  <aside>
+    <input id="q" type="search" placeholder="Search help" aria-label="Search help">
+    <details id="toc" open><summary>All articles</summary><nav aria-label="Help articles"><h2>Start here</h2><ul><li><a href="#home">Overview</a></li><li><a href="#getting-started">Getting Started</a></li><li><a href="#using-the-page">Using the Page</a></li></ul><h2>How it works</h2><ul><li><a href="#scoring-and-status">Scoring and Status</a></li><li><a href="#weighted-rankings">Weighted Rankings</a></li><li><a href="#chapter-rosters">Chapter Rosters</a></li><li><a href="#excel-reports">Excel Reports</a></li></ul><h2>Reference</h2><ul><li><a href="#privacy">Privacy</a></li><li><a href="#troubleshooting-and-known-limits">Troubleshooting and Known Limits</a></li><li><a href="#for-maintainers">For Maintainers</a></li><li><a href="#version-history">Version History</a></li></ul></nav></details>
+  </aside>
+  <main id="main" tabindex="-1" style="outline:none">
+    <section id="results" aria-live="polite" hidden></section>
+<article data-page="home" data-title="Overview">
+<h1 id="home">Power of One – Member Trends</h1>
+<p>A free tool that turns BNI <strong>Power of One</strong> monthly spreadsheets into trends for every member and chapter.</p>
+<p><strong>Open it here: <a href="https://keepingiteasy.github.io/power-of-one/" target="_blank" rel="noopener">https://keepingiteasy.github.io/power-of-one/</a></strong></p>
+<p>Created by <strong>BNI Lakefront</strong> (Highland Park, IL), built by Michael Federman of <a href="https://keepingiteasy.net" target="_blank" rel="noopener">Keeping IT Easy</a>. Any BNI chapter is welcome to use it.</p>
+<h2 id="home--what-it-answers">What it answers</h2>
+<ul><li>Who is improving, holding steady or slipping?</li><li>Which category is each member weakest in?</li><li>How does our chapter compare with others, and is it moving up?</li><li>Which part of the score is pulling the chapter down?</li></ul>
+<h2 id="home--start-here">Start here</h2>
+<ol><li><a href="#getting-started">Getting Started</a> – load your files and get your first results</li><li><a href="#using-the-page">Using the Page</a> – what each filter, table and chart shows</li><li><a href="#scoring-and-status">Scoring and Status</a> – how points, trends and focus areas work</li></ol>
+<h2 id="home--more">More</h2>
+<ul><li><a href="#weighted-rankings">Weighted Rankings</a> – how members and chapters are ranked</li><li><a href="#chapter-rosters">Chapter Rosters</a> – mark former members and add new ones</li><li><a href="#excel-reports">Excel Reports</a> – what is in the downloads</li><li><a href="#privacy">Privacy</a> – where your data goes (nowhere)</li><li><a href="#troubleshooting-and-known-limits">Troubleshooting and Known Limits</a> – fixes, and what to double-check</li><li><a href="#for-maintainers">For Maintainers</a> – the code, the offline reports and publishing</li><li><a href="#version-history">Version History</a></li></ul>
+<nav class="pager" aria-label="More articles"><i></i><a href="#getting-started"><span>Next</span>Getting Started</a></nav></article>
+<article data-page="getting-started" data-title="Getting Started">
+<h1 id="getting-started">Getting Started</h1>
+<p>You need a web browser and at least one monthly Power of One spreadsheet. There is nothing to install and no account.</p>
+<h2 id="getting-started--1-name-your-files">1. Name your files</h2>
+<p>Put the report month in each file name as <code>YYYY-MM</code>, for example:</p>
+<ul><li><code>2026-09 Power of One.xlsx</code></li><li><code>2026-10 Power of One.xlsx</code></li></ul>
+<p>The page uses this to put the months in order.</p>
+<h2 id="getting-started--2-load-them">2. Load them</h2>
+<ol><li>Open <a href="https://keepingiteasy.github.io/power-of-one/" target="_blank" rel="noopener">https://keepingiteasy.github.io/power-of-one/</a></li><li>Drag your files onto the box, or click <strong>Choose files</strong> and select several at once.</li><li>Wait for a check mark beside each month. A nationwide file can take several seconds.</li></ol>
+<p>If you load the same month twice, the newer upload replaces the older one.</p>
+<h2 id="getting-started--3-pick-your-chapter">3. Pick your chapter</h2>
+<p>Choose your chapter in the filters. The numbers, charts and member list all switch to it. The <strong>Member</strong> list then turns on so you can go straight to one person.</p>
+<h2 id="getting-started--4-save-your-roster-recommended">4. Save your roster (recommended)</h2>
+<p>The spreadsheets don't say who has left. Saving your current member list keeps former members out of your chapter's numbers. See <a href="#chapter-rosters">Chapter Rosters</a>.</p>
+<h2 id="getting-started--how-many-months-should-i-load">How many months should I load?</h2>
+<div class="tw"><table><thead><tr><th>Months</th><th>What you get</th></tr></thead><tbody><tr><td>1</td><td>Current scores and rankings</td></tr><tr><td>2</td><td>Change since last month</td></tr><tr><td>3 or more</td><td>Improving / Steady / Declining status</td></tr><tr><td>6 or more</td><td>A trend worth acting on</td></tr></tbody></table></div>
+<p>Load months in a row where you can. See <a href="#troubleshooting-and-known-limits">Troubleshooting and Known Limits</a> for why gaps matter.</p>
+<h2 id="getting-started--what-each-month-covers">What each month covers</h2>
+<p>Each report looks back over the <strong>six months before it</strong>. The October report covers April through September. One very good or bad month therefore changes the score gradually.</p>
+<nav class="pager" aria-label="More articles"><a href="#home"><span>Previous</span>Overview</a><a href="#using-the-page"><span>Next</span>Using the Page</a></nav></article>
+<article data-page="using-the-page" data-title="Using the Page">
+<h1 id="using-the-page">Using the Page</h1>
+<h2 id="using-the-page--filters">Filters</h2>
+<div class="tw"><table><thead><tr><th>Filter</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Category</strong></td><td>All categories side by side, the total score, or one category</td></tr><tr><td><strong>Level</strong></td><td>Once a category is picked, shows only members at that level, such as 0 points in Referrals</td></tr><tr><td><strong>Region</strong> and <strong>Chapter</strong></td><td>Narrow everything below. Region also sets who the rankings compare</td></tr><tr><td><strong>Member</strong></td><td>Turns on after you pick a chapter</td></tr><tr><td><strong>Status</strong></td><td>Improving, Steady, Declining, New and so on</td></tr><tr><td><strong>Search</strong></td><td>Finds a member by name</td></tr><tr><td><strong>Hide former members</strong></td><td>On each time the page opens. Hides people not on your roster, or missing from the latest report</td></tr></tbody></table></div>
+<h2 id="using-the-page--sections">Sections</h2>
+<p><strong>Summary tiles</strong> – active members, average score, how many are improving, steady or declining, and how many score 70 or more.</p>
+<p><strong>Overview</strong> – a card for the total score and each category: the current average, the change since the first month loaded, typical activity, how many members have full points or none, and a small trend chart. Click a card to focus on that category.</p>
+<p><strong>Members</strong> – one row per person. Click a column heading to sort, or a row to open that member.</p>
+<p><strong>Member detail</strong> – score history, points in each category by month, and the activity behind them. The history chart often goes back further than the files you loaded, because each file carries earlier scores.</p>
+<p><strong>Average score chart</strong> – follows whatever you have filtered.</p>
+<p><strong>Weighted rankings</strong> – see <a href="#weighted-rankings">Weighted Rankings</a>.</p>
+<p><strong>Chapters</strong> – each chapter's average by month.</p>
+<p>Tables show at most 300 rows at a time to stay fast. Use the filters to narrow them.</p>
+<h2 id="using-the-page--ideas-for-chapter-meetings">Ideas for chapter meetings</h2>
+<ul><li><strong>Education Coordinator:</strong> choose <strong>CEUs</strong>, level <strong>0 points</strong>.</li><li><strong>Visitor Host:</strong> choose <strong>Visitors</strong> and look at who is close to the next level.</li><li><strong>Mentor Coordinator:</strong> choose status <strong>New (≤2 months)</strong> to see who may need support.</li><li><strong>Leadership team:</strong> choose status <strong>Declining</strong> before planning check-ins.</li></ul>
+<p>A falling score can have a good reason, such as illness or travel. Treat it as a reason to ask, not a verdict.</p>
+<nav class="pager" aria-label="More articles"><a href="#getting-started"><span>Previous</span>Getting Started</a><a href="#scoring-and-status"><span>Next</span>Scoring and Status</a></nav></article>
+<article data-page="scoring-and-status" data-title="Scoring and Status">
+<h1 id="scoring-and-status">Scoring and Status</h1>
+<h2 id="scoring-and-status--points">Points</h2>
+<p>The total is out of <strong>100</strong>: five categories worth up to <strong>20</strong> each. The points come straight from the spreadsheet; this tool does not recalculate them.</p>
+<div class="tw"><table><thead><tr><th>Points</th><th>Attendance</th><th>Referrals / week</th><th>Visitors / week</th><th>1-to-1s / week</th><th>CEUs / week</th></tr></thead><tbody><tr><td><strong>20</strong></td><td>95–100%</td><td>1 or more</td><td>0.23 or more</td><td>1 or more</td><td>1 or more</td></tr><tr><td><strong>15</strong></td><td>85–94%</td><td>0.75–0.99</td><td>0.173–0.22</td><td>0.75–0.99</td><td>0.75–0.99</td></tr><tr><td><strong>10</strong></td><td>75–84%</td><td>0.5–0.74</td><td>0.115–0.172</td><td>0.5–0.74</td><td>0.5–0.74</td></tr><tr><td><strong>5</strong></td><td>–</td><td>0.25–0.49</td><td>0.057–0.114</td><td>0.25–0.49</td><td>0.25–0.49</td></tr><tr><td><strong>0</strong></td><td>Under 75%</td><td>Under 0.25</td><td>Under 0.057</td><td>Under 0.25</td><td>Under 0.25</td></tr></tbody></table></div>
+<p>These bands are from the Scoring sheet in the May 2026 report. If BNI changes them, the sheet in your own file is the one to trust.</p>
+<p>That sheet also says attendance counts lates and substitutes as half, and that medical leave has no effect.</p>
+<p><strong>In plain terms, over a full 26 weeks:</strong> full visitor points take about 6 visitors. Full points for referrals, 1-to-1s or CEUs take one a week.</p>
+<h2 id="scoring-and-status--status">Status</h2>
+<div class="tw"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Improving</strong></td><td>Gaining 2 or more points a month, or up 15 or more since the first month loaded</td></tr><tr><td><strong>Declining</strong></td><td>Losing 2 or more points a month, or down 15 or more</td></tr><tr><td><strong>Steady</strong></td><td>Anything between</td></tr><tr><td><strong>New this month</strong> / <strong>New (≤2 months)</strong></td><td>Too little data for a trend</td></tr><tr><td><strong>New – no data yet</strong></td><td>On your roster but not in any loaded file</td></tr><tr><td><strong>Not in latest report</strong></td><td>In an earlier month but not the newest</td></tr><tr><td><strong>Former member</strong></td><td>Not on the roster you saved</td></tr></tbody></table></div>
+<p>Improving, Steady and Declining need at least three months. The monthly trend is a best-fit line through all of a member's loaded scores, so one odd month doesn't decide it.</p>
+<h2 id="scoring-and-status--focus-area">Focus area</h2>
+<p>The category where the member has the fewest points in their latest report. Ties are settled in this order: CEUs, Visitors, Referrals, 1-to-1s, Attendance. If someone has several categories at 0, look at all of them.</p>
+<nav class="pager" aria-label="More articles"><a href="#using-the-page"><span>Previous</span>Using the Page</a><a href="#weighted-rankings"><span>Next</span>Weighted Rankings</a></nav></article>
+<article data-page="weighted-rankings" data-title="Weighted Rankings">
+<h1 id="weighted-rankings">Weighted Rankings</h1>
+<p>The ranking blends three things so it rewards more than one good month:</p>
+<div class="tw"><table><thead><tr><th>Part</th><th>Default weight</th><th>What it is</th></tr></thead><tbody><tr><td><strong>Latest score</strong></td><td>50%</td><td>The newest Power of One score</td></tr><tr><td><strong>Average</strong></td><td>30%</td><td>The average of every month loaded</td></tr><tr><td><strong>Trend</strong></td><td>20%</td><td>Points gained or lost per month, turned into a 0–100 score</td></tr></tbody></table></div>
+<p>For the trend part, flat counts as 50, gaining 10 a month counts as 100, and losing 10 a month counts as 0. Members with fewer than three months get a neutral 50.</p>
+<p><strong>Example:</strong> latest score 70, average 60, gaining 2 points a month (trend score 60):<br>0.5 × 70 + 0.3 × 60 + 0.2 × 60 = <strong>65</strong></p>
+<h2 id="weighted-rankings--changing-the-weights">Changing the weights</h2>
+<p>Type new numbers in the boxes. They don't need to add up to 100; the page scales them. Your choice is remembered in your browser, and <strong>Reset</strong> restores 50 / 30 / 20.</p>
+<h2 id="weighted-rankings--who-is-ranked-against-whom">Who is ranked against whom</h2>
+<ul><li>Only current members are ranked. Former members and people with no data are left out.</li><li>If you pick a <strong>Region</strong>, members are ranked within it. Otherwise they are ranked against everyone in the files you loaded.</li><li>A <strong>chapter's</strong> score is the average of its members' scores, so chapter size doesn't add points. Very small chapters can move a lot when one person changes.</li><li><strong>▲ ▼</strong> shows places gained or lost since the previous month loaded.</li></ul>
+<p>This ranking is this tool's own measure, not an official BNI one.</p>
+<nav class="pager" aria-label="More articles"><a href="#scoring-and-status"><span>Previous</span>Scoring and Status</a><a href="#chapter-rosters"><span>Next</span>Chapter Rosters</a></nav></article>
+<article data-page="chapter-rosters" data-title="Chapter Rosters">
+<h1 id="chapter-rosters">Chapter Rosters</h1>
+<p>The monthly files list who had activity, not who is a member today. A roster fixes that.</p>
+<h2 id="chapter-rosters--save-a-roster">Save a roster</h2>
+<ol><li>Pick your chapter and click <strong>Chapter roster</strong>.</li><li>Paste your current members, one name per line. You can also copy the whole table from your chapter's <strong>Member List</strong> page on the BNI website; only the names are used.</li><li>Click <strong>Save roster</strong>.</li></ol>
+<h2 id="chapter-rosters--what-changes">What changes</h2>
+<ul><li>People in the data but not on the roster become <strong>Former member</strong> and no longer count in the chapter's averages or rankings.</li><li>People on the roster but not in the data appear as <strong>New – no data yet</strong>.</li></ul>
+<p>Capital letters and nicknames in parentheses are ignored, so "Robert (Bob) Smith" matches "Robert Smith". A different first name, such as "Bob Smith", will not match. Use the spelling in the report.</p>
+<h2 id="chapter-rosters--good-to-know">Good to know</h2>
+<ul><li>The roster is saved <strong>only in the browser you used</strong>. Another computer or browser needs its own copy, and clearing site data removes it.</li><li>When membership changes, open <strong>Chapter roster</strong>, paste the new list and save again.</li><li><strong>Remove roster</strong> goes back to counting everyone in the data.</li></ul>
+<nav class="pager" aria-label="More articles"><a href="#weighted-rankings"><span>Previous</span>Weighted Rankings</a><a href="#excel-reports"><span>Next</span>Excel Reports</a></nav></article>
+<article data-page="excel-reports" data-title="Excel Reports">
+<h1 id="excel-reports">Excel Reports</h1>
+<h2 id="excel-reports--downloads-from-the-page">Downloads from the page</h2>
+<ul><li><strong>Download full Excel report</strong> – every member and chapter in the files you loaded</li><li><strong>Download chapter report</strong> – turns on after you pick a chapter; current members only</li></ul>
+<div class="tw"><table><thead><tr><th>Sheet</th><th>Contents</th></tr></thead><tbody><tr><td>Member Summary</td><td>Monthly scores, changes, status, activity, focus area, biggest gain and drop</td></tr><tr><td>Score History</td><td>Total score over the longest period your files cover</td></tr><tr><td>Attendance, Referrals, Visitors, 1-to-1s, CEUs</td><td>One sheet each, month by month</td></tr><tr><td>Chapter Trends</td><td>Chapter averages by month</td></tr><tr><td>Weighted Rank – Members / Chapters</td><td>The <a href="#weighted-rankings">Weighted Rankings</a>, using the weights on screen</td></tr><tr><td>Top Improvers / Top Decliners</td><td>The 25 biggest moves (full report only)</td></tr><tr><td>All Data</td><td>Every row behind the report (full report only)</td></tr><tr><td>About</td><td>Version, months included and credits</td></tr></tbody></table></div>
+<p>These downloads contain members' names and scores. Share them only with people who should see them.</p>
+<h2 id="excel-reports--formatted-reports">Formatted reports</h2>
+<p>The scripts in the repository build a color-coded workbook plus one workbook per chapter on your own computer. See <a href="#for-maintainers">For Maintainers</a>.</p>
+<nav class="pager" aria-label="More articles"><a href="#chapter-rosters"><span>Previous</span>Chapter Rosters</a><a href="#privacy"><span>Next</span>Privacy</a></nav></article>
+<article data-page="privacy" data-title="Privacy">
+<h1 id="privacy">Privacy</h1>
+<p><strong>Your spreadsheets never leave your computer.</strong> The page opens them inside your browser. Nothing is uploaded, and there is no account, database or tracking code in the page.</p>
+<h2 id="privacy--what-is-kept-and-where">What is kept, and where</h2>
+<div class="tw"><table><thead><tr><th>Item</th><th>Where</th></tr></thead><tbody><tr><td>Your spreadsheets</td><td>In memory until you close or reload the page</td></tr><tr><td>Chapter rosters</td><td>Saved in your browser on that computer</td></tr><tr><td>Ranking weights</td><td>Saved in your browser on that computer</td></tr></tbody></table></div>
+<p>On a shared computer, use <strong>Remove roster</strong> when you finish, or clear the site's data.</p>
+<h2 id="privacy--what-the-page-connects-to">What the page connects to</h2>
+<p>It loads from GitHub Pages, and loads the spreadsheet reader (SheetJS) from cdnjs. Those services can see that a page was visited, as with any website. They do not receive your files.</p>
+<h2 id="privacy--the-public-repository">The public repository</h2>
+<p>The code and these help pages are public. They contain no member data. Please don't put member names, scores or spreadsheets in issues, code or help pages.</p>
+<nav class="pager" aria-label="More articles"><a href="#excel-reports"><span>Previous</span>Excel Reports</a><a href="#troubleshooting-and-known-limits"><span>Next</span>Troubleshooting and Known Limits</a></nav></article>
+<article data-page="troubleshooting-and-known-limits" data-title="Troubleshooting and Known Limits">
+<h1 id="troubleshooting-and-known-limits">Troubleshooting and Known Limits</h1>
+<h2 id="troubleshooting-and-known-limits--common-fixes">Common fixes</h2>
+<div class="tw"><table><thead><tr><th>Problem</th><th>Try this</th></tr></thead><tbody><tr><td>Only one file loads, or a new feature is missing</td><td>Reload fully: <strong>Cmd+Shift+R</strong> on a Mac, <strong>Ctrl+F5</strong> on Windows</td></tr><tr><td>"can't tell the month"</td><td>Put the month in the file name, like <code>2026-10</code></td></tr><tr><td>"no 'Power of One' sheet" or "unexpected columns"</td><td>Use the original spreadsheet, not a copy with renamed sheets or columns</td></tr><tr><td>Someone who left still appears</td><td>Save a <a href="#chapter-rosters">roster</a></td></tr><tr><td>A member appears twice</td><td>Their name is spelled differently in two months</td></tr><tr><td>My roster is gone</td><td>It is saved per browser. Paste it again on this computer</td></tr><tr><td>The page is slow</td><td>A nationwide file has 70,000+ members. Pick a region or chapter</td></tr></tbody></table></div>
+<h2 id="troubleshooting-and-known-limits--known-limits-in-version-1-0">Known limits in version 1.0</h2>
+<p>Please double-check these before acting on them:</p>
+<ul><li><strong>People with the same name.</strong> Members are matched by name. With a nationwide file, someone who left can be mistaken for a different person elsewhere with the same name, and shown as a chapter move. Confirm any surprising move.</li><li><strong>Skipped months.</strong> If a month is missing, the trend treats the months on either side as if they were next to each other, which makes changes look faster.</li><li><strong>Averages include different people over time.</strong> "Since" figures on group averages compare whoever was present in each month. Members joining or leaving can move the average without anyone's results changing.</li><li><strong>Focus area ties.</strong> When several categories are at the same level, CEUs is listed first, though another may be easier to improve.</li></ul>
+<h2 id="troubleshooting-and-known-limits--report-a-problem">Report a problem</h2>
+<p>Open an <a href="https://github.com/KeepingITEasy/power-of-one/issues" target="_blank" rel="noopener">issue</a>. Describe what you did and what you saw, and <strong>leave out member names and spreadsheets</strong>.</p>
+<nav class="pager" aria-label="More articles"><a href="#privacy"><span>Previous</span>Privacy</a><a href="#for-maintainers"><span>Next</span>For Maintainers</a></nav></article>
+<article data-page="for-maintainers" data-title="For Maintainers">
+<h1 id="for-maintainers">For Maintainers</h1>
+<h2 id="for-maintainers--what-is-in-the-repository">What is in the repository</h2>
+<div class="tw"><table><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody><tr><td><code>index.html</code></td><td>The whole web page: layout, analysis and charts</td></tr><tr><td><code>help.html</code></td><td>These help pages, built from <code>docs/wiki/</code></td></tr><tr><td><code>docs/wiki/</code></td><td>The help articles, in Markdown</td></tr><tr><td><code>assets/</code></td><td>Logos and icons</td></tr><tr><td><code>Scripts/extract.py</code></td><td>Reads the monthly files</td></tr><tr><td><code>Scripts/build_reports.py</code></td><td>Builds the formatted Excel reports</td></tr><tr><td><code>Scripts/build_help.py</code></td><td>Turns the articles into <code>help.html</code></td></tr><tr><td><code>Scripts/dashboard_template.html</code></td><td>Layout for a simpler offline dashboard</td></tr></tbody></table></div>
+<p><code>Source Data/</code>, <code>Reports/</code> and all spreadsheets are ignored by git. <strong>Never commit member data.</strong></p>
+<h2 id="for-maintainers--build-the-offline-reports">Build the offline reports</h2>
+<p>Tested with Python 3.13.</p>
+<ol><li>In the project folder, create <code>Source Data</code> and <code>Reports</code>.</li><li>Put the monthly files in <code>Source Data</code>, each name starting with <code>YYYY-MM</code>.</li><li>Optional: add a roster as <code>Source Data/Rosters/&lt;Chapter name&gt;.csv</code>, one name per line.</li><li>From the project folder, run:</li></ol>
+<pre><code>python3 -m pip install openpyxl pandas</code></pre>
+<pre><code>python3 Scripts/build_reports.py</code></pre>
+<p><code>Reports</code> then holds the main workbook, one workbook per chapter in <code>Reports/Chapters</code>, and an offline dashboard.</p>
+<p><strong>Choose your regions first.</strong> <code>REGIONS</code> near the top of <code>Scripts/extract.py</code> limits the reports to IL Central, the three IL Northern regions and IA 2. Change the list for your area, or use <code>None</code> for every region.</p>
+<p>If a synced folder such as OneDrive times out while saving, set <code>POWER_OUT</code> to an existing folder elsewhere and copy the results in.</p>
+<h2 id="for-maintainers--publish-a-change">Publish a change</h2>
+<ol><li>Test <code>index.html</code> through a local web server with real files: file picker, drag and drop, light and dark mode, and phone width.</li><li>If the calculations changed, make the same change in <code>index.html</code> and <code>Scripts/</code>, and check that the numbers match.</li><li>Update the version and date in <code>APP</code>, near the top of the script in <code>index.html</code>.</li><li>Push to <code>main</code>. GitHub Pages publishes it, usually within a few minutes.</li><li>Update the articles in <code>docs/wiki/</code>, including <a href="#version-history">Version History</a>, then run <code>python3 Scripts/build_help.py</code> and push <code>help.html</code> too.</li></ol>
+<h2 id="for-maintainers--credits-and-trademarks">Credits and trademarks</h2>
+<p>Not an official BNI Global product. BNI® is a registered trademark of BNI Global, LLC. Chapters adapting this tool should check they may use the BNI logo.</p>
+<nav class="pager" aria-label="More articles"><a href="#troubleshooting-and-known-limits"><span>Previous</span>Troubleshooting and Known Limits</a><a href="#version-history"><span>Next</span>Version History</a></nav></article>
+<article data-page="version-history" data-title="Version History">
+<h1 id="version-history">Version History</h1>
+<h2 id="version-history--update-december-24-2026">Update – December 24, 2026</h2>
+<ul><li>Added these help pages, linked from the top of the tool</li></ul>
+<h2 id="version-history--1-0-november-4-2026">1.0 – November 4, 2026</h2>
+<p>First release.</p>
+<ul><li>Member, chapter and region trends from monthly Power of One files, read entirely in the browser</li><li>Category, level, region, chapter, member and status filters</li><li>Overview of the total score and all five categories</li><li>Member detail with score history and activity</li><li>Weighted rankings with adjustable weights</li><li>Chapter rosters for former and new members</li><li><strong>Hide former members</strong> switch, on by default</li><li>Support for nationwide files</li><li>Excel downloads for everyone or one chapter</li><li>Fixed: choosing several files at once loaded only the first</li></ul>
+<nav class="pager" aria-label="More articles"><a href="#for-maintainers"><span>Previous</span>For Maintainers</a><i></i></nav></article>
+  </main>
+</div>
+<footer>Created by BNI Lakefront (Highland Park, IL), built by Michael Federman of Keeping IT Easy. Free for any BNI chapter to use. Not an official BNI Global product; BNI® is a registered trademark of BNI Global, LLC.</footer>
+<script>
+"use strict";
+const arts = [...document.querySelectorAll("article")], links = [...document.querySelectorAll("aside li a")];
+const q = document.getElementById("q"), res = document.getElementById("results"), toc = document.getElementById("toc");
+const phone = matchMedia("(max-width:760px)");
+document.documentElement.classList.add("js");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function show(moved){
+  const id = decodeURIComponent(location.hash.slice(1)), a = arts.find(x => x.dataset.page === id.split("--")[0]) || arts[0];
+  res.hidden = true; q.value = "";
+  arts.forEach(x => x.classList.toggle("on", x === a));
+  links.forEach(l => l.hash.slice(1) === a.dataset.page ? l.setAttribute("aria-current","page") : l.removeAttribute("aria-current"));
+  document.title = a.dataset.title + " · Power of One Help";
+  if (phone.matches) toc.open = false;
+  if (moved){
+    const part = id.includes("--") && document.getElementById(id);
+    if (part) part.scrollIntoView(); else scrollTo(0, 0);
+    document.getElementById("main").focus({preventScroll:true});
+  }
+}
+addEventListener("hashchange", () => show(true));
+phone.addEventListener("change", () => { toc.open = !phone.matches; });
+// clicking a result for the article already in the address bar must still close the results
+document.addEventListener("click", e => { const l = e.target.closest('a[href^="#"]'); if (l && l.hash === location.hash) show(true); });
+q.addEventListener("input", () => {
+  const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!words.length) return show(false);
+  const hits = arts.map(a => {
+    const parts = [...a.children].filter(e => !e.matches(".pager")), text = parts.map(e => e.textContent).join(" ").toLowerCase();
+    if (!words.every(w => text.includes(w))) return null;
+    // the section holding the most search words, headings counting double
+    let head = parts[0], best = {n:0, head:parts[0], t:parts[1]?.textContent || ""};
+    parts.forEach(e => {
+      if (/^H\d$/.test(e.tagName)) head = e;
+      const t = e.textContent.toLowerCase(), n = words.filter(w => t.includes(w)).length * (e === head ? 2 : 1);
+      if (n > best.n) best = {n, head, t: e === head ? (e.nextElementSibling?.textContent || "") : [...e.querySelectorAll("tr,li")].map(x => [...x.children].map(c => c.textContent).join(" – ") || x.textContent).find(x => words.some(w => x.toLowerCase().includes(w))) || e.textContent};
+    });
+    return {a, best, n: best.n + (words.some(w => a.dataset.title.toLowerCase().includes(w)) ? 5 : 0)};
+  }).filter(Boolean).sort((x,y) => y.n - x.n);
+  const hl = t => esc(t).replace(new RegExp("(" + words.map(w => esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi"), "<mark>$1</mark>");
+  arts.forEach(a => a.classList.remove("on"));
+  res.hidden = false;
+  res.innerHTML = `<h1>${hits.length ? hits.length + (hits.length > 1 ? " articles" : " article") : "Nothing found"}</h1>` + (hits.length ? hits.map(h =>
+    `<p><a href="#${h.best.head.id}">${esc(h.a.dataset.title)}${h.best.head.tagName === "H1" ? "" : ": " + esc(h.best.head.textContent)}</a><br>${hl(h.best.t.length > 170 ? h.best.t.slice(0,170) + "…" : h.best.t)}</p>`).join("") : "<p>Try a shorter word, such as roster, trend or visitors.</p>");
+});
+show(!!location.hash);
+</script>
+</body>
+</html>

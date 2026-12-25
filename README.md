@@ -10,6 +10,8 @@ Analyze BNI **Power of One** monthly reports per member and see how each person 
 Power of One `.xlsx` files (named starting with the report month, e.g. `2026-10 Power of One.xlsx`).
 Files are processed entirely in your browser — nothing is uploaded.
 
+**Help:** https://keepingiteasy.github.io/power-of-one/help.html
+
 What you get:
 - Every member's score by month, 1-month change, change since first report, trend status
   (Improving / Steady / Declining / New) and the category to focus on

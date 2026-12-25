@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Power of One Trends</title>
+<meta name="description" content="How to use the Power of One Member Trends tool by BNI Lakefront.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<!-- Built by Scripts/build_help.py from docs/wiki. Edit the articles there, not help.html. -->
+<style>
+:root{color-scheme:light;--bg:#f4f4f5;--surface:#fff;--border:#dfe0e2;--text:#1d1d1f;--text2:#54565a;--brand:#d12031;--link:#b3192a;--soft:#fbe7ea;--code:#efeff1}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#141415;--surface:#1d1d1f;--border:#333438;--text:#f2f2f3;--text2:#c4c5c9;--link:#ff9aa5;--soft:#3a1519;--code:#2a2b2e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.bar{background:var(--brand);color:#fff;border-bottom:4px solid #54565a}
+.bar>div{max-width:1120px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:16px}
+.bar img{height:40px;width:auto}
+.bar b{font-size:20px;line-height:1.2}
+.bar a{margin-left:auto;color:#fff;border:1px solid rgba(255,255,255,.7);border-radius:8px;padding:6px 12px;text-decoration:none;font-size:14px;white-space:nowrap}
+.bar :focus-visible{outline-color:#fff}
+.lay{max-width:1120px;margin:0 auto;padding:24px 16px 48px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;align-items:start}
+aside{position:sticky;top:16px;font-size:15px}
+aside input{width:100%;font:inherit;font-size:16px;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+aside summary{display:none}
+aside h2{font-size:13px;color:var(--text2);margin:18px 0 4px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li a{display:block;padding:5px 10px;border-radius:6px;color:var(--text);text-decoration:none}
+aside li a:hover{background:var(--soft)}
+aside li a[aria-current]{background:var(--soft);font-weight:600}
+main{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px 32px;min-width:0}
+main>*{max-width:46rem}
+h1{font-size:28px;line-height:1.2;margin:0 0 14px;text-wrap:balance}
+article h2{font-size:20px;line-height:1.3;margin:30px 0 8px}
+article p,article ul,article ol{margin:0 0 14px}
+article li{margin:4px 0}
+.tw{overflow-x:auto;margin:0 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--border);min-width:84px}
+th{color:var(--text2);font-size:14px}
+code{background:var(--code);border-radius:4px;padding:1px 5px;font:14px ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+pre{background:var(--code);border-radius:8px;padding:12px;overflow-x:auto;margin:0 0 14px}
+pre code{padding:0;background:none;overflow-wrap:normal}
+.pager{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--border);margin-top:32px;padding-top:16px}
+.pager a{text-decoration:none;font-weight:600}
+.pager a:last-child{text-align:right}
+.pager span{display:block;font-size:13px;font-weight:400;color:var(--text2)}
+.js article:not(.on),#results[hidden]{display:none}
+#results a{font-weight:600}
+#results p{margin:0 0 16px}
+mark{background:var(--soft);color:inherit;border-radius:3px}
+footer{max-width:1120px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--text2)}
+@media (max-width:760px){
+  .lay{grid-template-columns:minmax(0,1fr);gap:14px;padding-top:14px}
+  aside{position:static}
+  aside summary{display:block;cursor:pointer;font-weight:600;padding:10px 0 2px}
+  main{padding:20px 16px}
+  .bar b{font-size:17px}
+  .bar img{height:32px}
+}
+@media print{.bar a,aside,.pager{display:none}.lay{display:block}main{border:0;padding:0}}
+</style>
+</head>
+<body>
+<header class="bar"><div><img src="assets/bni-logo-white.png" alt="BNI" width="104" height="40"><b>Power of One Help</b><a href="./">Open the tool</a></div></header>
+<div class="lay">
+  <aside>
+    <input id="q" type="search" placeholder="Search help" aria-label="Search help">
+    <details id="toc" open><summary>All articles</summary><nav aria-label="Help articles"><!--NAV--></nav></details>
+  </aside>
+  <main id="main" tabindex="-1" style="outline:none">
+    <section id="results" aria-live="polite" hidden></section>
+<!--ARTICLES-->
+  </main>
+</div>
+<footer>Created by BNI Lakefront (Highland Park, IL), built by Michael Federman of Keeping IT Easy. Free for any BNI chapter to use. Not an official BNI Global product; BNI® is a registered trademark of BNI Global, LLC.</footer>
+<script>
+"use strict";
+const arts = [...document.querySelectorAll("article")], links = [...document.querySelectorAll("aside li a")];
+const q = document.getElementById("q"), res = document.getElementById("results"), toc = document.getElementById("toc");
+const phone = matchMedia("(max-width:760px)");
+document.documentElement.classList.add("js");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function show(moved){
+  const id = decodeURIComponent(location.hash.slice(1)), a = arts.find(x => x.dataset.page === id.split("--")[0]) || arts[0];
+  res.hidden = true; q.value = "";
+  arts.forEach(x => x.classList.toggle("on", x === a));
+  links.forEach(l => l.hash.slice(1) === a.dataset.page ? l.setAttribute("aria-current","page") : l.removeAttribute("aria-current"));
+  document.title = a.dataset.title + " · Power of One Help";
+  if (phone.matches) toc.open = false;
+  if (moved){
+    const part = id.includes("--") && document.getElementById(id);
+    if (part) part.scrollIntoView(); else scrollTo(0, 0);
+    document.getElementById("main").focus({preventScroll:true});
+  }
+}
+addEventListener("hashchange", () => show(true));
+phone.addEventListener("change", () => { toc.open = !phone.matches; });
+// clicking a result for the article already in the address bar must still close the results
+document.addEventListener("click", e => { const l = e.target.closest('a[href^="#"]'); if (l && l.hash === location.hash) show(true); });
+q.addEventListener("input", () => {
+  const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!words.length) return show(false);
+  const hits = arts.map(a => {
+    const parts = [...a.children].filter(e => !e.matches(".pager")), text = parts.map(e => e.textContent).join(" ").toLowerCase();
+    if (!words.every(w => text.includes(w))) return null;
+    // the section holding the most search words, headings counting double
+    let head = parts[0], best = {n:0, head:parts[0], t:parts[1]?.textContent || ""};
+    parts.forEach(e => {
+      if (/^H\d$/.test(e.tagName)) head = e;
+      const t = e.textContent.toLowerCase(), n = words.filter(w => t.includes(w)).length * (e === head ? 2 : 1);
+      if (n > best.n) best = {n, head, t: e === head ? (e.nextElementSibling?.textContent || "") : [...e.querySelectorAll("tr,li")].map(x => [...x.children].map(c => c.textContent).join(" – ") || x.textContent).find(x => words.some(w => x.toLowerCase().includes(w))) || e.textContent};
+    });
+    return {a, best, n: best.n + (words.some(w => a.dataset.title.toLowerCase().includes(w)) ? 5 : 0)};
+  }).filter(Boolean).sort((x,y) => y.n - x.n);
+  const hl = t => esc(t).replace(new RegExp("(" + words.map(w => esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi"), "<mark>$1</mark>");
+  arts.forEach(a => a.classList.remove("on"));
+  res.hidden = false;
+  res.innerHTML = `<h1>${hits.length ? hits.length + (hits.length > 1 ? " articles" : " article") : "Nothing found"}</h1>` + (hits.length ? hits.map(h =>
+    `<p><a href="#${h.best.head.id}">${esc(h.a.dataset.title)}${h.best.head.tagName === "H1" ? "" : ": " + esc(h.best.head.textContent)}</a><br>${hl(h.best.t.length > 170 ? h.best.t.slice(0,170) + "…" : h.best.t)}</p>`).join("") : "<p>Try a shorter word, such as roster, trend or visitors.</p>");
+});
+show(!!location.hash);
+</script>
+</body>
+</html>

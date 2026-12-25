@@ -49,7 +49,11 @@ body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-syste
 .credit{margin-left:auto;text-align:right;font-size:12px;line-height:1.35}
 .credit b{display:block;font-size:14px;letter-spacing:.02em}
 .credit span{opacity:.9}
-@media(max-width:560px){.brandin{flex-wrap:wrap}.credit{margin-left:0;text-align:left;width:100%;border-top:1px solid rgba(255,255,255,.35);padding-top:8px}}
+.helplink{color:#fff;border:1px solid rgba(255,255,255,.7);border-radius:8px;padding:6px 14px;text-decoration:none;white-space:nowrap}
+.helplink:hover{background:rgba(255,255,255,.15)}
+.helplink:focus-visible{outline-color:#fff}
+.rnote a,.notes a{color:inherit}
+@media(max-width:560px){.brandin{flex-wrap:wrap}.credit{margin-left:0;text-align:left;width:100%;border-top:1px solid rgba(255,255,255,.35);padding-top:8px;order:2}.helplink{margin-left:auto;padding:6px 10px}.brandin{gap:10px}.brandin img{height:32px}h1{font-size:19px!important}}
 h1{font-size:22px;margin:0}
 footer{max-width:1280px;margin:0 auto;padding:0 16px 32px;font-size:12px;color:var(--muted)}
 footer .rule{border-top:1px solid var(--border);padding-top:14px;display:flex;align-items:center;gap:14px}
@@ -135,6 +139,7 @@ tr.hl{background:var(--brand-soft)}
     <span class="divider" aria-hidden="true"></span>
     <div><div class="eyebrow">Power of One</div><h1>Member Trends</h1></div>
     <div class="credit"><b>Created by BNI Lakefront</b><span>Highland Park, IL · <span id="verLine"></span></span></div>
+    <a class="helplink" href="help.html" target="_blank" rel="noopener">Help</a>
   </div>
 </header>
 <div class="wrap">
@@ -176,7 +181,7 @@ tr.hl{background:var(--brand-soft)}
     </div>
     <div class="card" id="rosterPanel">
       <h2 id="rosterTitle">Current members</h2>
-      <p class="rnote">Paste your chapter's current member list – one name per line, or copy the whole table from your chapter's <b>Member List</b> page on the BNI website (only the first column is used). Anyone in the Power of One data who isn't on this list is marked <b>Former member</b> and left out of the chapter's numbers. Names with no data yet are added as <b>New – no data yet</b>. The roster is saved in this browser only.</p>
+      <p class="rnote">Paste your chapter's current member list – one name per line, or copy the whole table from your chapter's <b>Member List</b> page on the BNI website (only the first column is used). Anyone in the Power of One data who isn't on this list is marked <b>Former member</b> and left out of the chapter's numbers. Names with no data yet are added as <b>New – no data yet</b>. The roster is saved in this browser only. <a href="help.html#chapter-rosters" target="_blank" rel="noopener">More about rosters</a></p>
       <textarea id="rosterText" spellcheck="false" aria-label="Chapter roster"></textarea>
       <div class="row">
         <button id="rosterSave">Save roster</button>
@@ -211,7 +216,7 @@ tr.hl{background:var(--brand-soft)}
         <button id="wReset" class="ghost">Reset</button>
       </div>
       <div class="tablewrap" style="max-height:520px"><table id="rankTbl"></table></div>
-      <p class="rnote" style="margin:8px 0 0">Weighted score = latest Power of One score, average of all loaded reports, and trend (points per month mapped to 0–100: flat = 50, +10/month = 100, −10/month = 0; under 3 months = 50). Only current members are ranked – within the region you pick, or across everything loaded. Chapters are ranked by their members' average. ▲▼ = places moved since the previous report.</p>
+      <p class="rnote" style="margin:8px 0 0">Weighted score = latest Power of One score, average of all loaded reports, and trend (points per month mapped to 0–100: flat = 50, +10/month = 100, −10/month = 0; under 3 months = 50). Only current members are ranked – within the region you pick, or across everything loaded. Chapters are ranked by their members' average. ▲▼ = places moved since the previous report. <a href="help.html#weighted-rankings" target="_blank" rel="noopener">See an example</a></p>
     </div>
     <div class="card" style="margin-top:14px">
       <h2>Chapters</h2>
@@ -221,7 +226,7 @@ tr.hl{background:var(--brand-soft)}
       <li>Each report covers the 6 months of PALMS data before it (the October report covers April–September).</li>
       <li><b>Improving</b> = trend ≥ +2 pts/month or ≥ +15 since first report; <b>Declining</b> = ≤ −2 pts/month or ≤ −15; otherwise <b>Steady</b>. Needs 3+ months.</li>
       <li><b>Focus area</b> = the category with the fewest points in the member's latest report.</li>
-      <li>Members are matched by name across chapters, so chapter moves keep their history. A spelling change shows as two members.</li>
+      <li>Members are matched by name across chapters, so chapter moves keep their history. A spelling change shows as two members. <a href="help.html#troubleshooting-and-known-limits" target="_blank" rel="noopener">What to double-check</a></li>
     </ul>
   </div>
 </div>
